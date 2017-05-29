@@ -1,6 +1,6 @@
 ====== Scripting with style ======
 
-FIXME continue
+http://wiki.bash-hackers.org/scripting/style
 
 These are some coding guidelines that helped me to read and understand my own code over the years. They also will help to produce code that will be a bit more robust than "if something breaks, I know how to fix it".
 
