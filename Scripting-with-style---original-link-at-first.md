@@ -1,25 +1,25 @@
-====== Scripting with style ======
+# Scripting with style
 
-http://wiki.bash-hackers.org/scripting/style
+[Original page](http://wiki.bash-hackers.org/scripting/style)
 
 These are some coding guidelines that helped me to read and understand my own code over the years. They also will help to produce code that will be a bit more robust than "if something breaks, I know how to fix it".
 
-This is not a bible, of course. But I have seen so much ugly and terrible code (not only in shell) during all the years, that I'm 100% convinced there needs to be //some// code layout and style. No matter which one you use, use it throughout your code (at least don't change it within the same shellscript file); don't change your code layout with your mood.
+This is not a bible, of course. But I have seen so much ugly and terrible code (not only in shell) during all the years, that I'm 100% convinced there needs to be _some_ code layout and style. No matter which one you use, use it throughout your code (at least don't change it within the same shellscript file); don't change your code layout with your mood.
 
 Some good code layout helps you to read your own code after a while. And of course it helps others to read the code.
 
-===== Indentation guidelines =====
+## Indentation guidelines
 
 Indentation is nothing that technically influences a script, it's only for us humans.
 
-I'm used to seeing/using indentation of //two space characters// (though many may prefer 4 spaces, see below in the discussion section):
+I'm used to seeing/using indentation of _two space character_ (though many may prefer 4 spaces, see below in the discussion section):
   * it's easy and fast to type
   * it's not a hard-tab that's displayed differently in different environments
   * it's wide enough to give a visual break and small enough to not waste too much space on the line
 
-Speaking of hard-tabs: Avoid them if possible. They only make trouble. I can imagine one case where they're useful: Indenting [[syntax:redirection#here_documents | here-documents]].
+Speaking of hard-tabs: Avoid them if possible. They only make trouble. I can imagine one case where they're useful: Indenting [](http://wiki.bash-hackers.org/syntax/redirection#here_documents).
 
-==== Breaking up lines ====
+### Breaking up lines
 
 Whenever you need to break lines of long code, you should follow one of these two rules:
 
