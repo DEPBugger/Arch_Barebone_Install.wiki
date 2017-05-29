@@ -37,7 +37,7 @@ activate some_very_long_option \
 
 Personally, with some exceptions, I prefer the first form because it supports the visual impression of "these belong together".
 
-==== Breaking compound commands ====
+### Breaking compound commands
 
 [[syntax:ccmd:intro | Compound commands]] form the structures that make a shell script different from a stupid enumeration of commands. Usually they contain a kind of "head" and a "body" that contains command lists. This type of compound command is relatively easy to indent.
 
