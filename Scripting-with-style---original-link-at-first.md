@@ -23,17 +23,17 @@ Speaking of hard-tabs: Avoid them if possible. They only make trouble. I can ima
 
 Whenever you need to break lines of long code, you should follow one of these two rules:
 
-__**Indention using command width:**__
-<code>
+**Indention using command width:**
+```bash
 activate some_very_long_option \
          some_other_option
-</code>
+```
 
-__**Indention using two spaces:**__
-<code>
+**Indention using two spaces:**
+```bash
 activate some_very_long_option \
   some_other_option
-</code>
+```
 
 Personally, with some exceptions, I prefer the first form because it supports the visual impression of "these belong together".
 
