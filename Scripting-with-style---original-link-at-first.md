@@ -39,7 +39,7 @@ Personally, with some exceptions, I prefer the first form because it supports th
 
 ==== Breaking compound commands ====
 
-[[syntax:ccmd:intro | Compound commands]] form the structures that make a shell script different from a stupid enumeration of commands. Usually they contain a kind of "head" and a "body" that contains command lists. This type of compound command is relatively easy to indent.
+[Compound commands](http://wiki.bash-hackers.org/syntax/ccmd/intro) form the structures that make a shell script different from a stupid enumeration of commands. Usually they contain a kind of "head" and a "body" that contains command lists. This type of compound command is relatively easy to indent.
 
 I'm used to (not all points apply to all compound commands, just pick the basic idea):
   * put the introducing keyword and the initial command list or parameters on one line ("head")
@@ -48,17 +48,17 @@ I'm used to (not all points apply to all compound commands, just pick the basic 
   * put the closing keyword on a separated line, indented like the initial introducing keyword
 
 What?! Well, here again:
-== Symbolic ==
-<code>
+**symbolic**
+```bash
 HEAD_KEYWORD parameters; BODY_BEGIN
   BODY_COMMANDS
 BODY_END
-</code>
+```
 
-== if/then/elif/else ==
+### if/then/elif/else
 This construct is a bit special, because it has keywords (''elif'', ''else'') "in the middle". The visually appealing way is to indent them like this:
 
-<code>
+```bash
 if ...; then
   ...
 elif ...; then
@@ -66,7 +66,7 @@ elif ...; then
 else
   ...
 fi
-</code>
+```
 
 == for ==
 <code>
